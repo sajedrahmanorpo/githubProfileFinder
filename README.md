@@ -1,4 +1,15 @@
-GitHub Profile Finder CLI (Kotlin)
+<p align="center">
+  <img src="assets/logo.svg" alt="GitHub Profile Finder" width="160">
+</p>
+
+<h1 align="center">GitHub Profile Finder</h1>
+
+<p align="center">
+  <b>CLI in pure Kotlin that fetches GitHub profiles via the REST API</b><br>
+  Real-time profiles · Zero dependencies · Graceful errors
+</p>
+
+---
 
 A lightweight Command-Line Interface (CLI) application built with **Pure Kotlin** that fetches real-time public GitHub user profiles using the official GitHub REST API.
 
