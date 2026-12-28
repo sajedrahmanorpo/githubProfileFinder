@@ -9,6 +9,22 @@
   Real-time profiles · Zero dependencies · Graceful errors
 </p>
 
+<p align="center">
+  English
+</p>
+
+<p align="center">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF">
+  <img alt="CLI" src="https://img.shields.io/badge/CLI-20303c">
+</p>
+
+<p align="center">
+  <a href="https://github.com/sajedrahmanorpo/githubProfileFinder/archive/refs/heads/main.zip">
+    <img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-e4573d?style=for-the-badge">
+  </a>
+</p>
+
+
 ---
 
 A lightweight Command-Line Interface (CLI) application built with **Pure Kotlin** that fetches real-time public GitHub user profiles using the official GitHub REST API.
